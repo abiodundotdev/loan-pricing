@@ -16,7 +16,7 @@ jobs:
       - run: ./gradlew build installDist
       - name: Smoke test the CLI
         run: build/install/loan-pricing/bin/loan-pricing apr --principal 100000 --rate 0.24 --term 12 --fee 2000
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: loan-pricing
           path: build/distributions/*
