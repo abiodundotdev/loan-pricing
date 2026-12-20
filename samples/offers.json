@@ -1,0 +1,6 @@
+[
+  { "name": "bank-reducing-24", "principal": 500000, "rate": 0.24, "instalments": 12, "frequency": "MONTHLY", "method": "REDUCING", "upfrontFee": 5000, "feePerInstalment": 0 },
+  { "name": "app-flat-24", "principal": 500000, "rate": 0.24, "instalments": 12, "frequency": "MONTHLY", "method": "FLAT", "upfrontFee": 0, "feePerInstalment": 0 },
+  { "name": "weekly-micro-loan", "principal": 500000, "rate": 0.30, "instalments": 52, "frequency": "WEEKLY", "method": "FLAT", "upfrontFee": 15000, "feePerInstalment": 200 },
+  { "name": "paygo-device-daily", "principal": 500000, "rate": 0.20, "instalments": 365, "frequency": "DAILY", "method": "REDUCING", "upfrontFee": 25000, "feePerInstalment": 0 }
+]
