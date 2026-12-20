@@ -12,7 +12,7 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
-      - uses: gradle/actions/setup-gradle@v4
+      - uses: gradle/actions/setup-gradle@v6
       - run: ./gradlew build installDist
       - name: Smoke test the CLI
         run: build/install/loan-pricing/bin/loan-pricing apr --principal 100000 --rate 0.24 --term 12 --fee 2000
